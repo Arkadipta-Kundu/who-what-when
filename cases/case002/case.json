@@ -1,0 +1,332 @@
+{
+"id": "case002",
+"title": "The Empty Apartment",
+"year": 2021,
+"difficulty": "Medium-Hard",
+"classification": "Unresolved Death Investigation",
+"description": "A university lecturer is found dead inside a locked apartment. No obvious cause of death. No obvious suspect. No clear motive.",
+
+"tree": [
+{
+"type": "folder",
+"name": "Case Summary",
+"children": [
+{
+"title": "Case Summary",
+"type": "markdown",
+"path": "documents/case_summary.md"
+},
+{
+"title": "Victim Profile",
+"type": "markdown",
+"path": "documents/victim_profile.md"
+},
+{
+"title": "Timeline",
+"type": "markdown",
+"path": "documents/timeline.md"
+}
+]
+},
+
+```
+{
+  "type": "folder",
+  "name": "Witness Statements",
+  "children": [
+    {
+      "title": "Neighbor",
+      "type": "markdown",
+      "path": "statements/statement_01_neighbor.md"
+    },
+    {
+      "title": "Maintenance Worker",
+      "type": "markdown",
+      "path": "statements/statement_02_maintenance_worker.md"
+    },
+    {
+      "title": "Department Colleague",
+      "type": "markdown",
+      "path": "statements/statement_03_department_colleague.md"
+    },
+    {
+      "title": "Ex-Wife",
+      "type": "markdown",
+      "path": "statements/statement_04_ex_wife.md"
+    },
+    {
+      "title": "Building Security",
+      "type": "markdown",
+      "path": "statements/statement_05_building_security.md"
+    },
+    {
+      "title": "Student",
+      "type": "markdown",
+      "path": "statements/statement_06_student.md"
+    }
+  ]
+},
+
+{
+  "type": "folder",
+  "name": "Apartment Evidence",
+  "children": [
+    {
+      "title": "Apartment Scene Report",
+      "type": "markdown",
+      "path": "documents/apartment_scene_report.md"
+    },
+    {
+      "title": "Property Inventory",
+      "type": "markdown",
+      "path": "documents/property_inventory.md"
+    },
+    {
+      "title": "Forensic Observations",
+      "type": "markdown",
+      "path": "documents/forensic_observations.md"
+    }
+  ]
+},
+
+{
+  "type": "folder",
+  "name": "Digital Evidence",
+  "children": [
+    {
+      "title": "Phone Activity Report",
+      "type": "markdown",
+      "path": "documents/phone_activity_report.md"
+    },
+    {
+      "title": "Laptop Activity Report",
+      "type": "markdown",
+      "path": "documents/laptop_activity_report.md"
+    },
+    {
+      "title": "Browser History Review",
+      "type": "markdown",
+      "path": "documents/browser_history_report.md"
+    },
+    {
+      "title": "Email Archive Report",
+      "type": "markdown",
+      "path": "documents/email_archive_report.md"
+    }
+  ]
+},
+
+{
+  "type": "folder",
+  "name": "Building Evidence",
+  "children": [
+    {
+      "title": "Access Log Review",
+      "type": "markdown",
+      "path": "documents/access_log_report.md"
+    },
+    {
+      "title": "Elevator Activity Report",
+      "type": "markdown",
+      "path": "documents/elevator_log_report.md"
+    },
+    {
+      "title": "Visitor Register Review",
+      "type": "markdown",
+      "path": "documents/visitor_register.md"
+    },
+    {
+      "title": "Security Camera Review",
+      "type": "markdown",
+      "path": "documents/security_camera_review.md"
+    }
+  ]
+},
+
+{
+  "type": "folder",
+  "name": "Medical Evidence",
+  "children": [
+    {
+      "title": "Autopsy Summary",
+      "type": "markdown",
+      "path": "documents/autopsy_summary.md"
+    },
+    {
+      "title": "Toxicology Report",
+      "type": "markdown",
+      "path": "documents/toxicology_report.md"
+    },
+    {
+      "title": "Medical History",
+      "type": "markdown",
+      "path": "documents/medical_history.md"
+    },
+    {
+      "title": "Prescription Records",
+      "type": "markdown",
+      "path": "documents/prescription_records.md"
+    },
+    {
+      "title": "Emergency Response Report",
+      "type": "markdown",
+      "path": "documents/emergency_response_report.md"
+    }
+  ]
+},
+
+{
+  "type": "folder",
+  "name": "Research Files",
+  "children": [
+    {
+      "title": "Research Notes",
+      "type": "markdown",
+      "path": "documents/research_notes.md"
+    },
+    {
+      "title": "Municipal Archive Review",
+      "type": "markdown",
+      "path": "documents/municipal_archive_summary.md"
+    },
+    {
+      "title": "Property Record Comparison",
+      "type": "markdown",
+      "path": "documents/historical_property_report.md"
+    },
+    {
+      "title": "Conference Correspondence",
+      "type": "markdown",
+      "path": "documents/conference_correspondence.md"
+    },
+    {
+      "title": "Faculty Administrative Report",
+      "type": "markdown",
+      "path": "documents/faculty_complaint_report.md"
+    }
+  ]
+},
+
+{
+  "type": "folder",
+  "name": "Personal Records",
+  "children": [
+    {
+      "title": "Journal Extracts",
+      "type": "markdown",
+      "path": "documents/journal_extracts.md"
+    },
+    {
+      "title": "Bank Activity Report",
+      "type": "markdown",
+      "path": "documents/bank_activity_report.md"
+    },
+    {
+      "title": "Insurance Policy Review",
+      "type": "markdown",
+      "path": "documents/insurance_policy.md"
+    },
+    {
+      "title": "Utility Usage Report",
+      "type": "markdown",
+      "path": "documents/utility_usage_report.md"
+    },
+    {
+      "title": "Personal Calendar Review",
+      "type": "markdown",
+      "path": "documents/personal_calendar.md"
+    }
+  ]
+},
+
+{
+  "type": "folder",
+  "name": "Final Evidence",
+  "children": [
+    {
+      "title": "Visitor Identification Report",
+      "type": "markdown",
+      "path": "documents/visitor_identification_report.md"
+    },
+    {
+      "title": "Specialist Toxicology Review",
+      "type": "markdown",
+      "path": "documents/specialist_toxicology_review.md"
+    },
+    {
+      "title": "Supplemental Archive Discovery",
+      "type": "markdown",
+      "path": "documents/supplemental_archive_discovery.md"
+    },
+    {
+      "title": "Identity Investigation",
+      "type": "markdown",
+      "path": "documents/identity_investigation.md"
+    },
+    {
+      "title": "Case Analyst Summary",
+      "type": "markdown",
+      "path": "documents/case_analyst_summary.md"
+    }
+  ]
+}
+```
+
+],
+
+"submission": [
+{
+"id": "theory",
+"type": "single_choice",
+"question": "What is the most likely explanation of Dr. Chatterjee's death?",
+"options": [
+"Natural Death",
+"Accidental Death",
+"Suicide",
+"Homicide"
+]
+},
+{
+"id": "visitor_role",
+"type": "single_choice",
+"question": "What role did the visitor most likely play?",
+"options": [
+"Unrelated Visitor",
+"Research Source",
+"Financial Associate",
+"Primary Suspect"
+]
+}
+],
+
+"scoring": {
+"theory": 35,
+"visitor_role": 15,
+"research": 20,
+"critical_evidence": 15,
+"timeline": 15
+},
+
+"ratings": [
+{
+"min": 90,
+"title": "CASE SOLVED"
+},
+{
+"min": 75,
+"title": "LIKELY CORRECT"
+},
+{
+"min": 60,
+"title": "PARTIAL RECONSTRUCTION"
+},
+{
+"min": 40,
+"title": "INCONCLUSIVE"
+},
+{
+"min": 0,
+"title": "UNSUPPORTED THEORY"
+}
+]
+}

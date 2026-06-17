@@ -1,0 +1,48 @@
+{
+"solution": {
+"theory": "Natural Death",
+
+```
+"visitor_role": "Research Source",
+
+"research": [
+  "Research Notes",
+  "Municipal Archive Review",
+  "Property Record Comparison",
+  "Journal Extracts",
+  "Conference Correspondence"
+],
+
+"critical_evidence": [
+  "Visitor Identification Report",
+  "Research Notes",
+  "Laptop Activity Report",
+  "Property Record Comparison",
+  "Utility Usage Report"
+],
+
+"timeline": [
+  "Archive Research",
+  "Visitor Arrives",
+  "Document Review",
+  "Final Recorded Activity",
+  "Death",
+  "Water Leak Begins",
+  "Body Discovery"
+]
+```
+
+},
+
+"scoreRules": {
+"single_choice": "exact",
+"multiple_choice": {
+"correct": 1,
+"incorrect": -0.25,
+"minimum": 0
+},
+"ordered": {
+"position_based": true
+}
+}
+}
