@@ -1,0 +1,27 @@
+{
+  "archive": {
+    "title": "Case Archive"
+  },
+  "cases": [
+    {
+      "id": "case001",
+      "title": "The Last Receipt",
+      "year": 2019,
+      "difficulty": "Medium",
+      "classification": "Cold Case - Missing Person",
+      "description": "An accountant disappeared after leaving work. Internal records are stored as Markdown case documents, while acquired financial records remain PDFs.",
+      "estimatedSolveTime": "15-20 minutes",
+      "path": "cases/case001/case.json"
+    },
+    {
+      "id": "test_case",
+      "title": "The Last Train Home",
+      "year": 2017,
+      "difficulty": "Medium",
+      "classification": "Missing Person",
+      "description": "A small validation case used to confirm the archive, case record, evidence viewer, findings submission, scoring, and review pipeline.",
+      "estimatedSolveTime": "5-10 minutes",
+      "path": "cases/test_case/case.json"
+    }
+  ]
+}

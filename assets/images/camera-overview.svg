@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#eef1f3"/>
+  <rect x="70" y="80" width="1060" height="620" fill="#d8dde1" stroke="#4b5258" stroke-width="4"/>
+  <rect x="160" y="170" width="320" height="180" fill="#c3c9ce" stroke="#4b5258" stroke-width="3"/>
+  <rect x="550" y="170" width="500" height="300" fill="#c3c9ce" stroke="#4b5258" stroke-width="3"/>
+  <rect x="220" y="450" width="720" height="130" fill="#c3c9ce" stroke="#4b5258" stroke-width="3"/>
+  <text x="90" y="55" font-family="Courier New" font-size="34" fill="#1f252a">WAREHOUSE 17 CAMERA COVERAGE BOARD</text>
+  <text x="250" y="265" font-family="Courier New" font-size="28" fill="#1f252a">Office</text>
+  <text x="740" y="325" font-family="Courier New" font-size="28" fill="#1f252a">Main Storage Floor</text>
+  <text x="480" y="525" font-family="Courier New" font-size="28" fill="#1f252a">Loading Bay Corridor</text>
+  <circle cx="230" cy="155" r="22" fill="#6c7a86"/>
+  <circle cx="590" cy="155" r="22" fill="#6c7a86"/>
+  <circle cx="1010" cy="155" r="22" fill="#6c7a86"/>
+  <circle cx="250" cy="430" r="22" fill="#8d2424"/>
+  <circle cx="960" cy="430" r="22" fill="#6c7a86"/>
+  <text x="190" y="740" font-family="Courier New" font-size="24" fill="#1f252a">Camera 2 marked offline in red during 20:58-21:16 window.</text>
+</svg>

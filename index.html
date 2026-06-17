@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case File Investigation Engine</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-title-group">
+        <p class="eyebrow">Evidence Management System</p>
+        <h1 id="case-title">Loading Case...</h1>
+      </div>
+      <div class="topbar-status">
+        <div class="status-chip">
+          <span class="status-label">Workspace</span>
+          <span class="status-value">Case Review</span>
+        </div>
+        <div class="status-chip">
+          <span class="status-label">Mode</span>
+          <span class="status-value">Read Only</span>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="home-button" class="chrome-button" type="button">Case Archive</button>
+        <button id="submission-button" class="chrome-button" type="button" hidden>Open Submission</button>
+        <button id="bookmark-button" class="chrome-button" type="button" disabled>Bookmark File</button>
+      </div>
+    </header>
+
+    <aside class="sidebar">
+      <section class="sidebar-panel">
+        <div class="panel-heading">
+          <h2 id="sidebar-title">Case Archive</h2>
+          <span id="sidebar-tag" class="panel-tag">Records</span>
+        </div>
+        <div id="case-meta" class="case-meta"></div>
+        <nav id="tree-root" class="tree-root" aria-label="Case files"></nav>
+      </section>
+
+      <section class="sidebar-panel sidebar-panel-bookmarks">
+        <div class="panel-heading">
+          <h2>Bookmarks</h2>
+          <span class="panel-tag">Local</span>
+        </div>
+        <div id="bookmark-list" class="bookmark-list"></div>
+      </section>
+    </aside>
+
+    <main class="viewer">
+      <div class="viewer-toolbar">
+        <div id="viewer-breadcrumbs" class="viewer-breadcrumbs">No file selected</div>
+        <div class="viewer-toolbar-meta">
+          <span class="viewer-meta-label">Viewer</span>
+          <span class="viewer-meta-value">Evidence Preview</span>
+        </div>
+      </div>
+      <section id="viewer-content" class="viewer-content" aria-live="polite">
+        <div class="empty-state">
+          <h2>Case Viewer Ready</h2>
+          <p>Select a document or image from the case index.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

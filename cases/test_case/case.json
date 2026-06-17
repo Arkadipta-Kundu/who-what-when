@@ -1,0 +1,110 @@
+{
+  "case": {
+    "id": "test_case",
+    "title": "The Last Train Home",
+    "details": [
+      { "label": "Case Number", "value": "CASE001" },
+      { "label": "Status", "value": "Open For Review" },
+      { "label": "Classification", "value": "Missing Person" },
+      { "label": "Difficulty", "value": "Medium" }
+    ]
+  },
+  "tree": [
+    {
+      "type": "folder",
+      "name": "Reports",
+      "children": [
+        {
+          "type": "file",
+          "title": "Case Summary",
+          "file": "documents/case_summary.pdf"
+        },
+        {
+          "type": "file",
+          "title": "Payroll Audit Report",
+          "file": "documents/payroll_audit.pdf"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Witness Statements",
+      "children": [
+        {
+          "type": "file",
+          "title": "Witness Statement 01",
+          "file": "documents/witness_statement_01.pdf"
+        },
+        {
+          "type": "file",
+          "title": "Witness Notes",
+          "file": "documents/witness_notes.txt"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Images",
+      "open": false,
+      "children": [
+        {
+          "type": "file",
+          "title": "CCTV Station View",
+          "file": "images/cctv_station.jpg"
+        },
+        {
+          "type": "file",
+          "title": "Parking Lot Overview",
+          "file": "images/parking_lot.jpg"
+        },
+        {
+          "type": "file",
+          "title": "Route Map",
+          "file": "images/route_map.png"
+        }
+      ]
+    }
+  ],
+  "submission": {
+    "title": "Submit Findings",
+    "instructions": "Review the available records and identify the person referenced by the evidence.",
+    "questions": [
+      {
+        "type": "single",
+        "question": "Who entered the warehouse?",
+        "choices": [
+          "John Carter",
+          "Sarah Mills",
+          "Mike Ross"
+        ],
+        "answer": "John Carter",
+        "points": 1
+      }
+    ],
+    "reviewBands": [
+      {
+        "min": 90,
+        "label": "CASE SOLVED",
+        "feedback": "Correctly identified the individual referenced in the available evidence."
+      },
+      {
+        "min": 75,
+        "label": "LIKELY CORRECT",
+        "feedback": "Most findings align with the available evidence, with only limited uncertainty."
+      },
+      {
+        "min": 60,
+        "label": "INCONCLUSIVE",
+        "feedback": "The submission reflects some of the evidence, but the conclusion is not fully established."
+      },
+      {
+        "min": 0,
+        "label": "UNSUBSTANTIATED THEORY",
+        "feedback": "The submission does not match the evidence available in this case file."
+      }
+    ]
+  },
+  "scoring": {
+    "mode": "all-or-nothing"
+  }
+}

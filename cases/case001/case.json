@@ -1,0 +1,221 @@
+{
+  "id": "case001",
+  "title": "The Last Receipt",
+  "year": 2019,
+  "difficulty": "Medium",
+  "classification": "Cold Case - Missing Person",
+  "description": "Accountant Ritwik Basu disappeared after leaving work. His vehicle was recovered two days later. No body was ever found.",
+  "tree": [
+    {
+      "type": "folder",
+      "name": "Case Summary",
+      "children": [
+        {
+          "title": "Primary Case Summary",
+          "type": "markdown",
+          "path": "documents/case_summary.md"
+        },
+        {
+          "title": "Victim Profile",
+          "type": "markdown",
+          "path": "documents/victim_profile.md"
+        },
+        {
+          "title": "Investigation Timeline",
+          "type": "markdown",
+          "path": "documents/timeline.md"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Witness Statements",
+      "children": [
+        {
+          "title": "Statement 01 - Wife",
+          "type": "markdown",
+          "path": "statements/statement_01_wife.md"
+        },
+        {
+          "title": "Statement 02 - Coworker",
+          "type": "markdown",
+          "path": "statements/statement_02_coworker.md"
+        },
+        {
+          "title": "Statement 03 - Security Guard",
+          "type": "markdown",
+          "path": "statements/statement_03_security_guard.md"
+        },
+        {
+          "title": "Statement 04 - Fuel Attendant",
+          "type": "markdown",
+          "path": "statements/statement_04_fuel_attendant.md"
+        },
+        {
+          "title": "Statement 05 - Sanjay Dutta",
+          "type": "markdown",
+          "path": "statements/statement_05_sanjay_dutta.md"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Digital Evidence",
+      "children": [
+        {
+          "title": "Phone Record Analysis",
+          "type": "pdf",
+          "path": "documents/Phone Record Analysis.pdf"
+        },
+        {
+          "title": "Cell Tower Location Report",
+          "type": "pdf",
+          "path": "documents/Cell Tower Location Report.pdf"
+        },
+        {
+          "title": "Email Review Summary",
+          "type": "pdf",
+          "path": "documents/Email Review Summary.pdf"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Financial Records",
+      "children": [
+        {
+          "title": "Payroll Audit",
+          "type": "pdf",
+          "path": "documents/Internal Payroll Audit.pdf"
+        },
+        {
+          "title": "Contractor Payment Ledger",
+          "type": "pdf",
+          "path": "documents/Contractor Payment Ledger.pdf"
+        },
+        {
+          "title": "Bank Transfer Summary",
+          "type": "pdf",
+          "path": "documents/Bank Transfer Summary.pdf"
+        },
+        {
+          "title": "Expense Reconciliation Report",
+          "type": "pdf",
+          "path": "documents/Expense Reconciliation Report.pdf"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Physical Evidence",
+      "children": [
+        {
+          "title": "Vehicle Examination Report",
+          "type": "pdf",
+          "path": "documents/Vehicle Examination Report.pdf"
+        },
+        {
+          "title": "Parking Lot Investigation",
+          "type": "pdf",
+          "path": "documents/Parking Lot Investigation.pdf"
+        },
+        {
+          "title": "Industrial Access Road Review",
+          "type": "pdf",
+          "path": "documents/Industrial Access Road Review.pdf"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Registration Records",
+      "children": [
+        {
+          "title": "RS Infrastructure Registration",
+          "type": "image",
+          "path": "documents/rs_infrastructure_registration.png"
+        },
+        {
+          "title": "Eastern Civil Registration",
+          "type": "image",
+          "path": "documents/eastern_civil_registration.png"
+        },
+        {
+          "title": "Metro Industrial Registration",
+          "type": "image",
+          "path": "documents/metro_industrial_registration.png"
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Photographic Evidence",
+      "children": [
+        {
+          "title": "Fuel Station CCTV",
+          "type": "image",
+          "path": "images/Fuel Station CCTV.png"
+        },
+        {
+          "title": "Mall CCTV",
+          "type": "image",
+          "path": "images/Mall CCTV.png"
+        },
+        {
+          "title": "Vehicle Interior",
+          "type": "image",
+          "path": "images/Vehicle Interior.png"
+        }
+      ]
+    }
+  ],
+  "submission": {
+    "title": "Submit Findings",
+    "instructions": "Review the available records and identify the individual and motive best supported by the evidence.",
+    "questions": [
+      {
+        "id": "suspect",
+        "type": "single",
+        "question": "Who is primarily responsible for Ritwik Basu's disappearance?",
+        "choices": [
+          "Sanjay Dutta",
+          "Madhurima Basu",
+          "Aniket Roy",
+          "Unknown"
+        ],
+        "answer": "Sanjay Dutta"
+      },
+      {
+        "id": "motive",
+        "type": "single",
+        "question": "What was the primary motive?",
+        "choices": [
+          "Insurance Fraud",
+          "Professional Rivalry",
+          "Payroll Fraud Cover-Up",
+          "Personal Debt"
+        ],
+        "answer": "Payroll Fraud Cover-Up"
+      },
+      {
+        "id": "evidence",
+        "type": "multiple",
+        "question": "Select the strongest supporting evidence.",
+        "choices": [
+          "Internal Payroll Audit",
+          "Contractor Payment Ledger",
+          "Cell Tower Location Report",
+          "Statement 04 - Fuel Attendant",
+          "Vehicle Examination Report",
+          "Victim Profile"
+        ],
+        "answers": [
+          "Internal Payroll Audit",
+          "Contractor Payment Ledger",
+          "Cell Tower Location Report",
+          "Statement 04 - Fuel Attendant"
+        ]
+      }
+    ]
+  }
+}

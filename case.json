@@ -1,0 +1,13 @@
+{
+  "app": {
+    "title": "Evidence Management System",
+    "defaultCaseId": "test-case"
+  },
+  "cases": [
+    {
+      "id": "test-case",
+      "title": "Test Case: Warehouse Entry",
+      "path": "cases/test_case/case.json"
+    }
+  ]
+}
